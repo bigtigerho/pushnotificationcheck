@@ -17,9 +17,10 @@ export const metadata = {
   description: "Every link purchase, in one place.",
   manifest: "/manifest.webmanifest",
   icons: {
-    icon: ["/icon-192.svg", "/favicon.ico"],
-    apple: "/icon-192.svg",
+    icon: ["/icon-192.png", "/favicon.ico"],
+    apple: "/icon-192.png",
   },
+  appleWebApp: { capable: true, statusBarStyle: "default", title: "Linkcart" },
 };
 
 export const viewport = {

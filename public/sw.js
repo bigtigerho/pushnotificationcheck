@@ -1,4 +1,4 @@
-const CACHE_NAME = "linkcart-shell-v1";
+const CACHE_NAME = "linkcart-shell-v2";
 const APP_SHELL = ["/", "/order", "/icon-192.svg", "/icon-512.svg"];
 
 self.addEventListener("install", (event) => {
